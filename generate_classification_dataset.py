@@ -63,4 +63,4 @@ def generate_classification_dataset(output_dir, num_images=100, img_size=(256, 2
 
 generate_classification_dataset("datasets/train", num_images=700)
 generate_classification_dataset("datasets/test", num_images=300)
-
+generate_classification_dataset("datasets/show_preds", num_images=5)
